@@ -100,6 +100,16 @@ action :add do
       action [:start, :enable]
     end
 
+    template '/etc/logrotate.d/redis' do
+      source 'redis_log-rotate.erb'
+      owner 'root'
+      group 'root'
+      mode '0644'
+      retries 2
+      cookbook 'redis'
+      variables(log_dir: ::File.dirname(log_file))
+    end
+
     if redis_hosts.length > 1
       directory sentinel_data_dir do
         owner user
@@ -198,6 +208,11 @@ action :remove do
     end
 
     file pid_file do
+      action :delete
+      ignore_failure true
+    end
+
+    file '/etc/logrotate.d/redis' do
       action :delete
       ignore_failure true
     end
