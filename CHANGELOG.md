@@ -1,6 +1,12 @@
 cookbook-redis CHANGELOG
 ===============
 
+## 1.0.1
+
+  - nilsver
+    - [d7fc2c0] Always set masterauth on clustered redis nodes
+    - [42cd0f0] Rotate redis logs by size
+
 ## 1.0.0
 
   - Miguel Negrón
