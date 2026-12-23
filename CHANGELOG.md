@@ -1,6 +1,14 @@
 cookbook-redis CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [feabcce] Merge pull request #10 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [feabcce] Merge pull request #10 from redBorder/improvement/#27292_remove_consul
+    - [016ade4] Remove consul dependencies
+
 ## 0.0.5
 
   - manegron
