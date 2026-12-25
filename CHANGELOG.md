@@ -1,6 +1,14 @@
 cookbook-redis CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [cb24c2e] Merge pull request #14 from redBorder/improvement/restart_on_failure
+  - manegron
+    - [cb24c2e] Merge pull request #14 from redBorder/improvement/restart_on_failure
+    - [f491c57] Restart redis and redis-sentinel when they die
+
 ## 1.0.2
 
   - Miguel Negrón
