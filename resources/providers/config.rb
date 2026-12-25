@@ -20,19 +20,21 @@ action :add do
     sentinel_pid_file = new_resource.sentinel_pid_file
     cluster_info = get_cluster_info(redis_hosts)
 
+    # The guards read the state files of dnf: each 'dnf module list' or 'dnf versionlock list'
+    # takes some 1 s, in every chef-client run
     execute 'reset redis module' do
       command 'dnf module reset -y redis'
-      only_if 'dnf module list --enabled | grep -q "^redis"'
+      only_if { dnf_module_state('redis') == 'enabled' }
     end
 
     execute 'disable redis module' do
       command 'dnf module disable -y redis'
-      not_if 'dnf module list --disabled | grep -q "^redis"'
+      not_if { dnf_module_state('redis') == 'disabled' }
     end
 
     execute 'lock redis version' do
       command "dnf versionlock add --raw 'redis-6.*'"
-      not_if 'dnf versionlock list | grep redis'
+      not_if { dnf_versionlocked?('redis') }
     end
 
     dnf_package 'redis' do

@@ -1,6 +1,14 @@
 cookbook-redis CHANGELOG
 ===============
 
+## 1.0.2
+
+  - Miguel Negrón
+    - [ef0c50c] Merge pull request #13 from redBorder/improvement/faster_chef_guards
+  - manegron
+    - [ef0c50c] Merge pull request #13 from redBorder/improvement/faster_chef_guards
+    - [f807bfc] Read the dnf state files in the guards of the redis module and lock
+
 ## 1.0.1
 
   - nilsver
