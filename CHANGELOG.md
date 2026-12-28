@@ -1,6 +1,13 @@
 cookbook-redis CHANGELOG
 ===============
 
+## 1.0.4
+
+  - Miguel Negrón
+    - [1cd5cf3] Merge pull request #15 from redBorder/feature/sbom
+  - manegron
+    - [1cd5cf3] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.3
 
   - Miguel Negrón
