@@ -1,6 +1,13 @@
 cookbook-redis CHANGELOG
 ===============
 
+## 1.0.7
+
+  - Miguel Negrón
+    - [dc4f62d] Merge pull request #21 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [bb0d4c6] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.6
 
   - Miguel Negrón
