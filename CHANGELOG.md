@@ -1,6 +1,13 @@
 cookbook-redis CHANGELOG
 ===============
 
+## 1.0.5
+
+  - Miguel Negrón
+    - [16a46cb] Merge pull request #16 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [1a25575] Pin the CI tools and restrict the workflow token
+
 ## 1.0.4
 
   - Miguel Negrón
